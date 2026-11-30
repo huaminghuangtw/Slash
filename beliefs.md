@@ -1,6 +1,6 @@
 ---
 description: 我信奉的核心原則
-modified: 2026-11-29
+modified: 2026-11-30
 ---
 
 * 咖哩飯不能拌。
@@ -35,26 +35,26 @@ modified: 2026-11-29
 * 人生沒有最好的選擇，只有在選擇之後，做到最好。[^20] [^21]
 * 健康是最前面的 1。少了這個 1，後面再多 0 也沒用。[^22]
 * 沒有白練的！任何 0.00000001% 的微小努力都算數。[^23]
-* 耐心是一種超能力；精通耐心的人，可以精通任何事物。[^24] [^25]
+* 耐心是一種超能力；精通耐心的人，可以精通任何事物。[^24] [^25] [^26] [^27]
 * 想像力比知識重要，行動比想像力重要，反省比行動重要。
-* 有時候，花時間才是最近的捷徑、繞遠路才是最短的捷徑。[^26]
-* 無論是不是在跑步，配速 [^27] 和補給 [^28] 都是關鍵因素。
-* 無論是不是在跑步，熱身 [^29] 和冷身 [^30] 兩者缺一不可。
+* 有時候，花時間才是最近的捷徑、繞遠路才是最短的捷徑。[^28]
+* 無論是不是在跑步，配速 [^29] 和補給 [^30] 都是關鍵因素。
+* 無論是不是在跑步，熱身 [^31] 和冷身 [^32] 兩者缺一不可。
 * 不管什麼事，結局一定是好的。如果不是，代表還沒到最後。
 * 無論發生什麼事，都是當下能發生最好的事，都是最好的安排。
-* 100% 堅守原則，要比 98% 來得容易。每天，比某天還要容易。[^31]
+* 100% 堅守原則，要比 98% 來得容易。每天，比某天還要容易。[^33]
 * 把睡眠、運動、飲食這三個面向做到極致，其他事情自然水到渠成。
 * 是你的就會是你的。如果還沒得到，代表迭代次數還不夠，回家再練練。
 * 勞動是人類的義務。沒有勞動，就沒有正常人的生活。勞動是快活的根源。
-* 人一輩子中最重要的任務，是 [發現自己的天職](https://youtu.be/iG9CE55wbtY) [^32]，然後像瘋子一樣努力。
+* 人一輩子中最重要的任務，是 [發現自己的天職](https://youtu.be/iG9CE55wbtY) [^34]，然後像瘋子一樣努力。
 * 你完全可以過讓旁人一頭霧水的生活。你可以晚上七點睡覺，凌晨四點起床。
-* 人生一定是痛苦的，但我們可以在非自願性痛苦來臨前，選擇 [先吃自願性的苦](https://huam.ing/20261021)。[^33] [^34]
+* 人生一定是痛苦的，但我們可以在非自願性痛苦來臨前，選擇 [先吃自願性的苦](https://huam.ing/20261021)。[^35] [^36]
 * [我的身體不是我的，我的心智不是我的，我的情緒不是我的；我只是他們的代管者。](https://huam.ing/5-hindrances-to-self-mastery)
-* 沒有任何事是永恆的，所有起起伏伏都會過去，無論是美好的體驗，或痛苦的經歷。[^35]
-* 人生中最珍貴的東西都是免費的；或者說：是無價的、是不能外包的、是再多錢也買不到的。[^36] [^37]
-* 多數努力，其實是在窮忙。一味埋頭苦幹，有時只是逃避思考如何簡化、讓事情更簡單。用手思考、頭手要並用。[^38]
+* 沒有任何事是永恆的，所有起起伏伏都會過去，無論是美好的體驗，或痛苦的經歷。[^37]
+* 人生中最珍貴的東西都是免費的；或者說：是無價的、是不能外包的、是再多錢也買不到的。[^38] [^39]
+* 多數努力，其實是在窮忙。一味埋頭苦幹，有時只是逃避思考如何簡化、讓事情更簡單。用手思考、頭手要並用。[^40]
 * [成功是一種感覺。它是不能衡量的，也不能戴在手上，更不能掛在牆上。成功，不是他人的尊敬，也不是社會的讚美。成功，是只有自己一個人的時候，打從心底為自己的努力感到驕傲。](https://www.goodreads.com/quotes/927691-what-is-success-to-laugh-often-and-much-to-win)
-* 人生本來就毫無意義，所有東西生不帶來，死不帶去，大家都是來旅行的；唯一能短暫擁有的，只有當下的體驗。所以，在有限的生命裡，無限地探索體驗、搜集回憶，才是這輩子最重要的事。[^39]
+* 人生本來就毫無意義，所有東西生不帶來，死不帶去，大家都是來旅行的；唯一能短暫擁有的，只有當下的體驗。所以，在有限的生命裡，無限地探索體驗、搜集回憶，才是這輩子最重要的事。[^41]
 
 [^1]: _“There are also many situations in which it makes tactical sense to defer, delay, delegate, or procrastinate on any given task, and go work on something else instead in the meantime; not everything is equally important, and also a given task may in fact become much easier (and be completed in a much better way) if one waits for one’s own skills to get stronger, or for other events to happen that reduce the importance or need for the task in the first place.” — Terence Tao_
 [^2]: _“Patience is also a form of action.” — Auguste Rodin_
@@ -81,17 +81,19 @@ modified: 2026-11-29
 [^23]: _“If you cannot do great things, do small things in a great way.” — Napoleon Hill_
 [^24]: _“Genius is eternal patience.” — Michelangelo_
 [^25]: _“Adopt the pace of nature, her secret is patience.” — Ralph Waldo Emerson_
-[^26]: _「識得最近的路，最短也最長；而最遠的路，最長也最短。」— 周夢蝶_
-[^27]: 妥善分配體力：先慢後快、精準發力。
-[^28]: 回血 ⚡️
-[^29]: 例如：晨間儀式、斷食後的復食典禮、啟動深度工作模式
-[^30]: 例如：睡前儀式、飯後散步行程、高強度專注後的刻意放鬆
-[^31]: _“It’s easier to hold your principles 100 percent of the time than it is to hold them 98 percent of the time.” — Clayton M. Christensen, [How Will You Measure Your Life?](https://www.goodreads.com/work/quotes/18907551)_
-[^32]: _[“Most of life is a search for who and what needs you the most.” — Naval Ravikant](https://x.com/naval/status/797865441783709696)_
-[^33]: _“Do not pray for an easy life, pray for the strength to endure a difficult one.” — Bruce Lee_
-[^34]: _“You can make a couple hard changes or you can live a hard life.” — Emily Ballesteros, [The Cure for Burnout](https://www.goodreads.com/work/quotes/188727257)_
-[^35]: [This too shall pass](https://en.wikipedia.org/wiki/This_too_shall_pass)
-[^36]: _[“A fit body, a calm mind, a house full of love. These things cannot be bought—they must be earned.” — Naval Ravikant](https://twitter.com/naval/status/966512979066765313)_
-[^37]: _“As you take your eyes off the false prize, you put them on the real prizes: friends, family, sharing, caring, learning, meeting challenges, intimacy, rest, and being present, connected, and respected. In other words, those best things in life that are free. Like all things natural, building this wealth takes time, attention, patience, and reciprocity.” — Vicki Robin, [Your Money or Your Life](https://www.goodreads.com/work/quotes/1509321)_
-[^38]: _“I think most people are working too hard. I think most people are just basically spinning wheels. The older you get, the better you get at just declining work that you know is useless. I have this theory that 99% of work that you do is useless. You still have to do it because it’s iterating your way to the 1% that is useful. But, in an ideal world, if you are omniscient, you would just cut to the 1%.” — Naval Ravikant_
-[^39]: _“The business of life is the acquisition of memories. In the end that’s all there is.” — Bill Perkins, [Die with Zero](https://www.goodreads.com/work/quotes/71291883)_
+[^26]: _[“You can have it all. Just not all at once.” — Oprah Winfrey](https://www.goodreads.com/quotes/11820-you-can-have-it-all-just-not-all-at-once)_
+[^27]: _[“Time is what keeps everything from happening at once.” — Ray Cummings, The Girl in the Golden Atom](https://www.goodreads.com/quotes/79650-time-is-what-keeps-everything-from-happening-at-once)_
+[^28]: _「識得最近的路，最短也最長；而最遠的路，最長也最短。」— 周夢蝶_
+[^29]: 妥善分配體力：先慢後快、精準發力。
+[^30]: 回血 ⚡️
+[^31]: 例如：晨間儀式、斷食後的復食典禮、啟動深度工作模式
+[^32]: 例如：睡前儀式、飯後散步行程、高強度專注後的刻意放鬆
+[^33]: _“It’s easier to hold your principles 100 percent of the time than it is to hold them 98 percent of the time.” — Clayton M. Christensen, [How Will You Measure Your Life?](https://www.goodreads.com/work/quotes/18907551)_
+[^34]: _[“Most of life is a search for who and what needs you the most.” — Naval Ravikant](https://x.com/naval/status/797865441783709696)_
+[^35]: _“Do not pray for an easy life, pray for the strength to endure a difficult one.” — Bruce Lee_
+[^36]: _“You can make a couple hard changes or you can live a hard life.” — Emily Ballesteros, [The Cure for Burnout](https://www.goodreads.com/work/quotes/188727257)_
+[^37]: [This too shall pass](https://en.wikipedia.org/wiki/This_too_shall_pass)
+[^38]: _[“A fit body, a calm mind, a house full of love. These things cannot be bought—they must be earned.” — Naval Ravikant](https://twitter.com/naval/status/966512979066765313)_
+[^39]: _“As you take your eyes off the false prize, you put them on the real prizes: friends, family, sharing, caring, learning, meeting challenges, intimacy, rest, and being present, connected, and respected. In other words, those best things in life that are free. Like all things natural, building this wealth takes time, attention, patience, and reciprocity.” — Vicki Robin, [Your Money or Your Life](https://www.goodreads.com/work/quotes/1509321)_
+[^40]: _“I think most people are working too hard. I think most people are just basically spinning wheels. The older you get, the better you get at just declining work that you know is useless. I have this theory that 99% of work that you do is useless. You still have to do it because it’s iterating your way to the 1% that is useful. But, in an ideal world, if you are omniscient, you would just cut to the 1%.” — Naval Ravikant_
+[^41]: _“The business of life is the acquisition of memories. In the end that’s all there is.” — Bill Perkins, [Die with Zero](https://www.goodreads.com/work/quotes/71291883)_
