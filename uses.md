@@ -1,6 +1,6 @@
 ---
 description: Things I use daily
-modified: 2026-11-27
+modified: 2026-12-03
 ---
 
 # Personal Productivity System
@@ -40,7 +40,6 @@ modified: 2026-11-27
 * [Permalink Opener](https://github.com/kepano/obsidian-permalink-opener)
 * [Quick Switcher++](https://github.com/darlal/obsidian-switcher-plus)
 * [Shell commands](https://github.com/taitava/obsidian-shellcommands)
-* [Similar Notes](https://github.com/joybro/obsidian-similar-notes)
 * [Smart Typography](https://github.com/mgmeyers/obsidian-smart-typography)
 * [Tag Wrangler](https://github.com/pjeby/tag-wrangler)
 * [Templater](https://github.com/silentvoid13/Templater)
@@ -82,13 +81,16 @@ modified: 2026-11-27
 
 # Miscellaneous
 
-* Code editor: [Visual Studio Code](https://code.visualstudio.com)
-* Text expander: [Espanso](https://espanso.org)
-* Blue light filter: [f.lux](https://justgetflux.com)
-* Web browser: [Brave](https://brave.com)
-* RSS reader: [Unread](https://www.goldenhillsoftware.com/unread)
-* Password manager: [Bitwarden](https://bitwarden.com)
-* Bookmarks & tabs manager: [Floccus](https://floccus.org)
+|                          |                                                                        |
+| ------------------------ | ---------------------------------------------------------------------- |
+| Code editor              | [Visual Studio Code](https://code.visualstudio.com)                    |
+| Text expander            | [Espanso](https://espanso.org)                                         |
+| Blue light filter        | [f.lux](https://justgetflux.com)                                       |
+| Web browser              | [Brave](https://brave.com)                                             |
+| RSS reader               | [Unread](https://www.goldenhillsoftware.com/unread)                    |
+| Password manager         | [Bitwarden](https://bitwarden.com)                                     |
+| Bookmarks & tabs manager | [Floccus](https://floccus.org)                                         |
+| Office chair             | [BLACKROLL® GYMBALL](https://blackroll.com/products/blackroll-gymball) |
 
 [^1]: A cute running cat animation in the menubar.
 [^2]: It disables temporal dither that gets sent to all displays on Mac, **reducing eyestrain** with little to no degradation in image quality.
