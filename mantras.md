@@ -1,12 +1,13 @@
 ---
 description: What I keep telling myself
-modified: 2026-12-01
+modified: 2026-12-03
 ---
 
 * Do what you can’t.
 * No hurry. No pause.
 * Be sincere, not serious.
 * Human being, not doing.
+* When in doubt, zoom out.
 * I am him inside and out, always here and now.
 * Work hard in silence. Let your work make the noise.
 * Live simple, work hard, be honest, then you are free.
