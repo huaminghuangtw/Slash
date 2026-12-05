@@ -1,14 +1,18 @@
 ---
 description: What I keep telling myself
-modified: 2026-12-03
+modified: 2026-12-05
 ---
 
+* I might be wrong.
 * Do what you can’t.
 * No hurry. No pause.
+* Everything is my fault.
 * Be sincere, not serious.
 * Human being, not doing.
 * When in doubt, zoom out.
+* Eat food. Not too much. Mostly plants.
 * I am him inside and out, always here and now.
+* I will never be perfect, but I can always be better.
 * Work hard in silence. Let your work make the noise.
 * Live simple, work hard, be honest, then you are free.
 * Work hard until you no longer have to introduce yourself.
