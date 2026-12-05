@@ -35,7 +35,6 @@ modified: 2026-12-03
 * [Hider](https://github.com/kepano/obsidian-hider)
 * [Linter](https://github.com/platers/obsidian-linter)
 * [Minimal Theme Settings](https://github.com/kepano/obsidian-minimal-settings)
-* [Note Refactor](https://github.com/lynchjames/note-refactor-obsidian)
 * [Pandoc Reference List](https://github.com/obsidian-community/obsidian-pandoc-reference-list)
 * [Permalink Opener](https://github.com/kepano/obsidian-permalink-opener)
 * [Quick Switcher++](https://github.com/darlal/obsidian-switcher-plus)
