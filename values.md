@@ -1,6 +1,6 @@
 ---
 description: 我努力實踐的價值觀
-modified: 2026-12-01
+modified: 2026-12-05
 ---
 
 * 以終為始。[^1]
@@ -26,11 +26,12 @@ modified: 2026-12-01
 * 好記性不如爛筆頭。靈感出現時，立刻寫下來。[^12] [^13]
 * 放下執念、一切隨緣、順其自然、跟著能量流動。[^14] [^15]
 * 準備好之前就開始行動，精疲力盡之前就停止行動。[^16]
-* 放下自尊心，別把自己太當一回事，同時又很有自信。[^17]
-* 放棄沒有複利累積效果的東西，只玩沒有終點線的無限遊戲。[^18]
+* 對不重要的事毫不留戀，對真正重要的事毫不保留。[^17]
+* 放下自尊心，別把自己太當一回事，同時又很有自信。[^18] [^19]
+* 放棄沒有複利累積效果的東西，只玩沒有終點線的無限遊戲。[^20]
 * 仔細傾聽身體的耳語與內心的聲音，他們會指引你下一步要怎麼走。
-* 除非逼不得已，才動用意志力 [^19]。大部分時候處在「**專注，但放鬆**」的狀態。[^20] [^21]
-* 決定投入一件事後，定期用「[世界級標準](https://chengweihu.com/pg-on-great-work/)」賞自己一頓粗飽 [^22] [^23] [^24]；同時帶著敬畏之心，默默耕耘，不帶目標地努力，[讓慾望安靜](https://huam.ing/20251213)、讓成果自己說話、讓獎勵自己報到。[^25] [^26] [^27]
+* 除非逼不得已，才動用意志力 [^21]。大部分時候處在「**專注，但放鬆**」的狀態。[^22] [^23]
+* 決定投入一件事後，定期用「[世界級標準](https://chengweihu.com/pg-on-great-work/)」賞自己一頓粗飽 [^24] [^25] [^26]；同時帶著敬畏之心，默默耕耘，不帶目標地努力，[讓慾望安靜](https://huam.ing/20251213)、讓成果自己說話、讓獎勵自己報到。[^27] [^28] [^29]
 
 [^1]: _“If you don’t know where you’re going, you might not like where you end up.” — David Bach, [The Latte Factor](https://www.goodreads.com/work/quotes/66413238)_
 [^2]: _“Concentrate all your thoughts upon the work at hand. The sun’s rays do not burn until brought to a focus.” — Alexander Graham Bell_
@@ -48,14 +49,16 @@ modified: 2026-12-01
 [^14]: _「道常無為而無不為。」— 老子《道德經》第三十七章_
 [^15]: _「菩提本無樹，明鏡亦非台；本來無一物，何處惹塵埃？」—《六祖壇經》_
 [^16]: _“As you start to walk on the way, the way appears.” — Rumi_
-[^17]: _[“A major failure mode is when your ego-to-ability ratio is > 1. When your ego exceeds your ability, you break the feedback loop to reality. Smash your ego. Internalize responsibility. Do whatever it takes.⁣” — Elon Musk](https://x.com/garrytan/status/1936466932330324165)_
-[^18]: _[“All the benefits in life come from compound interest - relationship, money, learning, habits - anything of importance.” — Naval Ravikant](https://nav.al/long-term)_
-[^19]: 「把對的行動重複練成不需思考的習慣」才是正解。
-[^20]: _“I only do what is easy. I only write when I immediately know how to do it, if I falter for a moment, I put the matter aside and do something else.” — Niklas Luhmann_
-[^21]: _“Before you try to increase your willpower, try to decrease the friction in your environment.” — James Clear_
-[^22]: _“Whatever you do, strive to do it so well that no man living and no man dead and no man yet to be born could do it any better.” — Benjamin Mays_
-[^23]: _“If you’re not 100% into it, somebody else who is 100% into it will outperform you. And they won’t just outperform you by a little bit, they’ll outperform you by a lot.” — Naval Ravikant_
-[^24]: The most powerful sign of social proof is in [doing great work](https://paulgraham.com/greatwork.html). Your work is your [three-dimensional business card](https://herbertlui.net/three-dimensional-business-cards/).
-[^25]: Just shoot. Don’t aim. Work hard in silence. Let your work make the noise.
-[^26]: _“If you aim at nothing, you will hit it every time.” — Zig Ziglar_
-[^27]: _[“Don’t aim at success. The more you aim at it and make it a target, the more you are going to miss it. For success, like happiness, cannot be pursued; it must ensue, and it only does so as the unintended side effect of one’s personal dedication to a cause greater than oneself or as the by-product of one’s surrender to a person other than oneself. Happiness must happen, and the same holds for success: you have to let it happen by not caring about it. I want you to listen to what your conscience commands you to do and go on to carry it out to the best of your knowledge. Then you will live to see that in the long-run—in the long-run, I say!—success will follow you precisely because you had forgotten to think about it.” — Viktor E. Frankl, Man’s Search for Meaning](http://goodreads.com/quotes/34673-don-t-aim-at-success-the-more-you-aim-at-it)_
+[^17]: Be ruthless about what you reject, but wholehearted about what you accept.
+[^18]: _[“A major failure mode is when your ego-to-ability ratio is > 1. When your ego exceeds your ability, you break the feedback loop to reality. Smash your ego. Internalize responsibility. Do whatever it takes.⁣” — Elon Musk](https://x.com/garrytan/status/1936466932330324165)_
+[^19]: Take your work seriously, but not yourself.
+[^20]: _[“All the benefits in life come from compound interest - relationship, money, learning, habits - anything of importance.” — Naval Ravikant](https://nav.al/long-term)_
+[^21]: 「把對的行動重複練成不需思考的習慣」才是正解。
+[^22]: _“I only do what is easy. I only write when I immediately know how to do it, if I falter for a moment, I put the matter aside and do something else.” — Niklas Luhmann_
+[^23]: _“Before you try to increase your willpower, try to decrease the friction in your environment.” — James Clear_
+[^24]: _“Whatever you do, strive to do it so well that no man living and no man dead and no man yet to be born could do it any better.” — Benjamin Mays_
+[^25]: _“If you’re not 100% into it, somebody else who is 100% into it will outperform you. And they won’t just outperform you by a little bit, they’ll outperform you by a lot.” — Naval Ravikant_
+[^26]: The most powerful sign of social proof is in [doing great work](https://paulgraham.com/greatwork.html). Your work is your [three-dimensional business card](https://herbertlui.net/three-dimensional-business-cards/).
+[^27]: Just shoot. Don’t aim. Work hard in silence. Let your work make the noise.
+[^28]: _“If you aim at nothing, you will hit it every time.” — Zig Ziglar_
+[^29]: _[“Don’t aim at success. The more you aim at it and make it a target, the more you are going to miss it. For success, like happiness, cannot be pursued; it must ensue, and it only does so as the unintended side effect of one’s personal dedication to a cause greater than oneself or as the by-product of one’s surrender to a person other than oneself. Happiness must happen, and the same holds for success: you have to let it happen by not caring about it. I want you to listen to what your conscience commands you to do and go on to carry it out to the best of your knowledge. Then you will live to see that in the long-run—in the long-run, I say!—success will follow you precisely because you had forgotten to think about it.” — Viktor E. Frankl, Man’s Search for Meaning](http://goodreads.com/quotes/34673-don-t-aim-at-success-the-more-you-aim-at-it)_
