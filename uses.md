@@ -1,6 +1,6 @@
 ---
 description: Things I use daily
-modified: 2026-12-03
+modified: 2026-12-05
 ---
 
 # Personal Productivity System
