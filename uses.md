@@ -1,6 +1,6 @@
 ---
 description: Things I use daily
-modified: 2026-12-05
+modified: 2026-12-07
 ---
 
 # Personal Productivity System
@@ -54,6 +54,12 @@ modified: 2026-12-05
 * [Stillcolor](https://github.com/aiaf/Stillcolor) [^2]
 * [Bluesnooze](https://github.com/odlp/bluesnooze) [^3]
 * [noTunes](https://github.com/tombonez/noTunes) [^4]
+
+# Stationary
+
+* [Uni-ball One F](https://www.mpuni.co.jp/products/ballpoint_pens/gel/uniball_one/one_f.html)
+* [Tombow MONO graph fine](https://www.tombow.com/en/products/monograph-fine)
+* [Uni KURU TOGA](https://kurutoga.com)
 
 # Sport Gears
 
