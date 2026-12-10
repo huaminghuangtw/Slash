@@ -30,12 +30,12 @@ modified: 2026-12-07
 * [CustomJS](https://github.com/saml-dev/obsidian-custom-js)
 * [Dataview](https://github.com/blacksmithgu/obsidian-dataview)
 * [Default New Tab Page](https://github.com/chrisgrieser/new-tab-default-page)
-* [Footnote Shortcut](https://github.com/michabrugger/obsidian-footnotes)
+* [Footnote Shortcut](https://github.com/comprehensive-jason/obsidian-footnotes)
 * [Front Matter Title](https://github.com/snezhig/obsidian-front-matter-title)
 * [Hider](https://github.com/kepano/obsidian-hider)
 * [Linter](https://github.com/platers/obsidian-linter)
 * [Minimal Theme Settings](https://github.com/kepano/obsidian-minimal-settings)
-* [Pandoc Reference List](https://github.com/obsidian-community/obsidian-pandoc-reference-list)
+* [Pandoc Reference List](https://github.com/community-archive/obsidian-pandoc-reference-list)
 * [Permalink Opener](https://github.com/kepano/obsidian-permalink-opener)
 * [Quick Switcher++](https://github.com/darlal/obsidian-switcher-plus)
 * [Shell commands](https://github.com/taitava/obsidian-shellcommands)
@@ -46,7 +46,7 @@ modified: 2026-12-07
 * [Unique attachments](https://github.com/dy-sh/obsidian-unique-attachments)
 * [Update Relative Links](https://github.com/val3344/obsidian-update-relative-links)
 * [Wrap with shortcuts](https://github.com/manic/obsidian-wrap-with-shortcuts)
-* [Zotero Integration](https://github.com/obsidian-community/obsidian-zotero-integration)
+* [Zotero Integration](https://github.com/community-archive/obsidian-zotero-integration)
 
 # macOS Tools
 
