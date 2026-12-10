@@ -1,6 +1,6 @@
 ---
 description: 關於我
-modified: 2026-12-06
+modified: 2026-12-10
 ---
 
  👋 嗨，我是樺明，歡迎來到我的個人博物館、數位花園暨第二大腦！
@@ -121,7 +121,7 @@ modified: 2026-12-06
 [^14]: 最喜歡去公園的斜坡大草坪，躺在瑜伽墊上做這些事 ☺️
 [^15]: 在人生最後一刻無撼地說出：此生足矣 😮‍💨
 [^16]: _“Your goal in life is to be able to say on the day before you die that you have fully become yourself.” — Kevin Kelly_
-[^17]: 或者說：不把外在、表面的東西太當一回事，單純用愛發電、為愛而生的人事物 😍
+[^17]: 或者說：不把外在評價、表面功夫太當一回事，單純用愛發電、為愛而生的人事物 😍
 [^18]: [死了以後要做什麼？](https://androidsky.netlify.app/lib.tngs.tn.edu.tw_2000/android/new/new-13.html)
 [^19]: 例如：練習 [鍵盤快捷鍵](https://huam.ing/keyboard-hotkey)
 [^20]: 而且，我準備了很多 [山珍](https://huam.ing/bookmarks)[海味](https://huam.ing/subscriptions) 來餵食大腦，每天都飽到天靈蓋 🫃🏽
