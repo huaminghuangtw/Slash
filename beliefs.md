@@ -1,6 +1,6 @@
 ---
 description: 我信奉的核心原則
-modified: 2026-12-07
+modified: 2026-12-11
 ---
 
 * 咖哩飯不能拌。
@@ -54,7 +54,7 @@ modified: 2026-12-07
 * 人生中最珍貴的東西都是免費的；或者說：是無價的、是不能外包的、是再多錢也買不到的。[^41] [^42]
 * 多數努力，其實是在窮忙。一味埋頭苦幹，有時只是逃避思考如何簡化、讓事情更簡單。用手思考、頭手要並用。[^43]
 * [成功是一種感覺。它是不能衡量的，也不能戴在手上，更不能掛在牆上。成功，不是他人的尊敬，也不是社會的讚美。成功，是只有自己一個人的時候，打從心底為自己的努力感到驕傲。](https://www.goodreads.com/quotes/927691-what-is-success-to-laugh-often-and-much-to-win)
-* 人生本來就毫無意義，所有東西生不帶來，死不帶去，大家都是來旅行的；唯一能短暫擁有的，只有當下的體驗。所以，在有限的生命裡，無限地探索體驗、搜集回憶，才是這輩子最重要的事。[^44]
+* 人生本來就毫無意義，所有東西生不帶來，死不帶去，大家都是來旅行的；唯一能短暫擁有的，只有當下的體驗。所以，在有限的生命裡，無限地探索、搜集回憶，才是這輩子最重要的事。[^44]
 
 [^1]: _“There are also many situations in which it makes tactical sense to defer, delay, delegate, or procrastinate on any given task, and go work on something else instead in the meantime; not everything is equally important, and also a given task may in fact become much easier (and be completed in a much better way) if one waits for one’s own skills to get stronger, or for other events to happen that reduce the importance or need for the task in the first place.” — Terence Tao_
 [^2]: _“Patience is also a form of action.” — Auguste Rodin_
