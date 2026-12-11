@@ -1,6 +1,6 @@
 ---
 description: What I keep telling myself
-modified: 2026-12-05
+modified: 2026-12-11
 ---
 
 * I might be wrong.
@@ -11,6 +11,7 @@ modified: 2026-12-05
 * Human being, not doing.
 * When in doubt, zoom out.
 * Eat food. Not too much. Mostly plants.
+* Take a simple idea, and take it seriously.
 * I am him inside and out, always here and now.
 * I will never be perfect, but I can always be better.
 * Work hard in silence. Let your work make the noise.
