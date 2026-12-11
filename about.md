@@ -1,6 +1,6 @@
 ---
 description: 關於我
-modified: 2026-12-10
+modified: 2026-12-11
 ---
 
  👋 嗨，我是樺明，歡迎來到我的個人博物館、數位花園暨第二大腦！
@@ -17,22 +17,22 @@ modified: 2026-12-10
 * 超級厭惡噪音
 * 無法一心二用
 * 金針菇愛好者
-* 飯前會練習感恩 [^9]
-* 偶像是 [小熊維尼](https://huam.ing/20260102) [^10]
-* 拒絕平庸的平凡人 [^11]
-* 喜歡用 [攪拌匙](https://www.google.com/search?q=攪拌匙&udm=2) 吃飯 [^12]
+* 偶像是 [小熊維尼](https://huam.ing/20260102) [^9]
+* 拒絕平庸的平凡人 [^10]
+* 喜歡用 [攪拌匙](https://www.google.com/search?q=攪拌匙&udm=2) 吃飯 [^11]
 * 努力邁向注意力自由
 * 出生於高雄 [安田婦產科](https://www.google.com/search?q=安田婦產科)
-* 沒有 [燕麥粥](https://www.google.com/search?q=porridge&udm=2) 會活不下去 [^13]
+* 沒有 [燕麥粥](https://www.google.com/search?q=porridge&udm=2) 會活不下去 [^12]
 * 好奇起來，連自己都會怕
 * 很需要內在成就感和意義感
 * [睡覺](https://huam.ing/20260106) 是我每天最重要的任務
-* 興趣是發呆、[呼吸](https://youtu.be/DbDoBzGY3vo)、觀察人類 [^14]
+* 興趣是發呆、[呼吸](https://youtu.be/DbDoBzGY3vo)、觀察人類 [^13]
 * 喜歡透過 [寫作](https://huam.ing/writing) 來探索內心感受
-* 很怕自己 [帶著未開發的潛能死去](https://sive.rs/htl23) [^15] [^16]
+* 很怕自己 [帶著未開發的潛能死去](https://sive.rs/htl23) [^14] [^15]
 * 花很多時間冥想、[散步](https://huam.ing/walking)、冷熱交替
 * 每日手機螢幕時間不會超過 1 小時
-* 欣賞 [樸實無華、簡單粗暴](https://huam.ing/20260806) 的人事物 [^17]
+* 欣賞 [樸實無華、簡單粗暴](https://huam.ing/20260806) 的人事物 [^16]
+* 飯前會練習感恩 [^17]，飯後會去走路
 * 目前就讀人生學校，預計延畢一輩子
 * 想 [幫助臺灣的學生運動員有更好的環境](https://huam.ing/mission)
 * 想跟魯夫一樣伸縮自如，沒事就會 [拉個筋](https://huam.ing/stretch)
@@ -113,15 +113,15 @@ modified: 2026-12-10
 [^6]: _[“I don’t want to rule or conquer anyone. I should like to help everyone - if possible - Jew, Gentile - black man - white. We all want to help one another. Human beings are like that. We want to live by each other’s happiness - not by each other’s misery.” — Charlie Chaplin](https://youtu.be/J7GY1Xg6X20)_
 [^7]: _[「長大後，你可以不懂快樂，但不能不懂寂寞。」— 張西](https://www.youtube.com/shorts/3Qr9tlj_G-w)_
 [^8]: I’m not anti-social. I’m just pro-solitude.
-[^9]: 只是為了讓眼前的食物更好吃 😁
-[^10]: 小熊維尼最喜歡的時間是「現在」、最喜歡的日子是「今天」、最喜歡的地方是「這裡」；而我最喜歡的字，是「Enoughness」。
-[^11]: _“I think it is possible for ordinary people to choose to be extraordinary.” — Elon Musk_
-[^12]: 為什麼？(1) 省力 (2) 份量控制
-[^13]: 燕麥粥之於我，就像波菜之於大力水手卜派一樣 💪
-[^14]: 最喜歡去公園的斜坡大草坪，躺在瑜伽墊上做這些事 ☺️
-[^15]: 在人生最後一刻無撼地說出：此生足矣 😮‍💨
-[^16]: _“Your goal in life is to be able to say on the day before you die that you have fully become yourself.” — Kevin Kelly_
-[^17]: 或者說：不把外在評價、表面功夫太當一回事，單純用愛發電、為愛而生的人事物 😍
+[^9]: 小熊維尼最喜歡的時間是「現在」、最喜歡的日子是「今天」、最喜歡的地方是「這裡」；而我最喜歡的字，是「Enoughness」。
+[^10]: _“I think it is possible for ordinary people to choose to be extraordinary.” — Elon Musk_
+[^11]: 為什麼？(1) 省力 (2) 份量控制
+[^12]: 燕麥粥之於我，就像波菜之於大力水手卜派一樣 💪
+[^13]: 最喜歡去公園的斜坡大草坪，躺在瑜伽墊上做這些事 ☺️
+[^14]: 在人生最後一刻無撼地說出：此生足矣 😮‍💨
+[^15]: _“Your goal in life is to be able to say on the day before you die that you have fully become yourself.” — Kevin Kelly_
+[^16]: 或者說：不把外在評價、表面功夫太當一回事，單純用愛發電、為愛而生的人事物 😍
+[^17]: 只是為了讓眼前的食物更好吃 😁
 [^18]: [死了以後要做什麼？](https://androidsky.netlify.app/lib.tngs.tn.edu.tw_2000/android/new/new-13.html)
 [^19]: 例如：練習 [鍵盤快捷鍵](https://huam.ing/keyboard-hotkey)
 [^20]: 而且，我準備了很多 [山珍](https://huam.ing/bookmarks)[海味](https://huam.ing/subscriptions) 來餵食大腦，每天都飽到天靈蓋 🫃🏽
