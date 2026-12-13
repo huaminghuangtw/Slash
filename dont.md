@@ -1,6 +1,6 @@
 ---
 description: 我提醒自己不要做的事
-modified: 2026-12-10
+modified: 2026-12-13
 ---
 
 > “All I want to know is where I’m going to die, so I’ll never go there.” — Charlie Munger
@@ -48,7 +48,7 @@ modified: 2026-12-10
 [^15]: 你只需要努力討好自己、你只需要向自己證明自己的價值。
 [^16]: _[“No one will ever be as good at being you than you are. No one can compete with you on being you.” — Naval Ravikant](https://x.com/naval/status/797865441783709696)_
 [^17]: _“Be who you are and say what you feel, because those who mind don’t matter and those who matter don’t mind.” — Dr. Seuss_
-[^18]: 但發呆、睡午覺、無所事事並不是浪費時間，做沒有意義的工作才是。
+[^18]: 發呆、睡午覺、無所事事不是浪費時間、享受當下不是浪費時間、事先安排好的享樂不是浪費時間，做沒有意義的工作才是浪費時間。
 [^19]: _“You are what you do, not what you say you’ll do.” — Carl Jung_
 [^20]: _“If you start by promising what you don’t even have yet, you’ll lose your desire to work towards getting it.” — Paulo Coelho_
 [^21]: _“Because a huge percentage of the stuff that I tend to be automatically certain of is, it turns out, totally wrong and deluded.” — David Foster Wallace_
