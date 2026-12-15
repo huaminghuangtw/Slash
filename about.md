@@ -1,13 +1,12 @@
 ---
 description: 關於我
-modified: 2026-12-12
+modified: 2026-12-14
 ---
 
  👋 嗨，我是樺明，歡迎來到我的個人博物館、數位花園暨第二大腦！
 
 # 對自己的描述
 
-* INFJ
 * 和尚 [^1]
 * [數據控](https://huam.ing/now)
 * 細節控 [^2]
@@ -32,8 +31,8 @@ modified: 2026-12-12
 * 花很多時間冥想、[散步](https://huam.ing/walking)、冷熱交替
 * 每日手機螢幕時間不會超過 1 小時
 * 欣賞 [樸實無華、簡單粗暴](https://huam.ing/20260806) 的人事物 [^16]
-* 飯前會練習感恩 [^17]，飯後會去走路
 * 目前就讀人生學校，預計延畢一輩子
+* 飯前會練習感恩 [^17]，飯後會去走路
 * 想 [幫助臺灣的學生運動員有更好的環境](https://huam.ing/mission)
 * 想跟魯夫一樣伸縮自如，沒事就會 [拉個筋](https://huam.ing/stretch)
 * 正在把自己訓練成 [每天持續進步](https://huam.ing/20260523) 的 [永動機](https://huam.ing/deep-work-machine)
@@ -41,11 +40,11 @@ modified: 2026-12-12
 * 想 [幫助人類活在沒有手機成癮和數位焦慮的世界](https://huam.ing/mission)
 * 受《[瓦爾登湖](https://en.wikipedia.org/wiki/Walden)》啟發，嚮往精神富足的 [簡單生活](https://huam.ing/20260306)
 * 思考慢，但 [長遠](https://huam.ing/mission)，只想玩有複利效果的 [無限遊戲](https://huam.ing/finite-and-infinite-games) [^18]
-* 喜歡研究生產力 [^19] 和 [自動化](https://shortcutomation.com)，因為時間非常非常珍貴
 * 對於 [健康](https://huam.ing/lifelog)、[卓越](https://huam.ing/dear-today-me)、[真理](https://huam.ing/beliefs) 的追尋，有著無可救藥的熱情
-* 我 [不看新聞](https://huam.ing/20260731)，也 [不滑社群媒體](https://huam.ing/quit-social-media)，因為會忘記自己是誰 [^20]
-* 理工直男，曾受過 [機械工程](https://pme.site.nthu.edu.tw/) 和 [計算力學](https://www.tum.de/en/studies/degree-programs/detail/computational-mechanics-master-of-science-msc) 的填鴨式教育 [^21]
+* 我 [不看新聞](https://huam.ing/20260731)，也 [不滑社群媒體](https://huam.ing/quit-social-media)，因為會忘記自己是誰 [^19]
+* 理工直男，曾受過 [機械工程](https://pme.site.nthu.edu.tw/) 和 [計算力學](https://www.tum.de/en/studies/degree-programs/detail/computational-mechanics-master-of-science-msc) 的填鴨式教育 [^20]
 * 討厭各種形式的資源浪費，老是想找到 [剛剛好](../Blog/posts/20251114.md) 的甜蜜點
+* 喜歡研究生產力 [^21] 和 [自動化](https://shortcutomation.com)，因為時間非常非常珍貴
 * 希望 [墓誌銘](https://huam.ing/20260828) 上寫著：黃樺明，到最後一刻，[姿勢依舊向前](https://youtu.be/RRHqKIzMml8?t=26)
 * 喜歡 [耐力運動](https://www.strava.com/athletes/huaminghuang)，尤其是騎公路車和 [跑步](https://huam.ing/20261021)，長大想玩 [鐵人三項](https://www.ironman.com/races/im-world-championship-kona)
 * 看起來像體育班的非科班普通生，小時候的夢想是當職業運動員 [^22]
@@ -124,9 +123,9 @@ modified: 2026-12-12
 [^16]: 或者說：不把外在評價、表面功夫太當一回事，單純用愛發電、為愛而生的人事物 😍
 [^17]: 只是為了讓眼前的食物更好吃 😁
 [^18]: [死了以後要做什麼？](https://androidsky.netlify.app/lib.tngs.tn.edu.tw_2000/android/new/new-13.html)
-[^19]: 例如：練習 [鍵盤快捷鍵](https://huam.ing/keyboard-hotkey)
-[^20]: 而且，我準備了很多 [山珍](https://huam.ing/bookmarks)[海味](https://huam.ing/subscriptions) 來餵食大腦，每天都飽到天靈蓋 🫃🏽
-[^21]: 目前仍在從填鴨式教育的荼毒中恢復…… 盡量讓自己每天都進頭腦健身房做思想舉重 🏋️‍♂️
+[^19]: 而且，我準備了很多 [山珍](https://huam.ing/bookmarks)[海味](https://huam.ing/subscriptions) 來餵食大腦，每天都飽到天靈蓋 🫃🏽
+[^20]: 目前仍在從填鴨式教育的荼毒中恢復…… 盡量讓自己每天都進頭腦健身房做思想舉重 🏋️‍♂️
+[^21]: 例如：練習 [鍵盤快捷鍵](https://huam.ing/keyboard-hotkey)
 [^22]: 但現在的夢想是當職業睡覺運動員 😆 效仿對象是 [Bryan Johnson](https://x.com/bryan_johnson/status/1824078073018581129) 🛌
 [^23]: 確切日期是 2022 年 11 月 15 日
 [^24]: _“Instead of feeling that you’ve blown the day and thinking, “I’ll get back on track tomorrow,” try thinking of each day as a set of four quarters: morning, midday, afternoon, evening. If you blow one quarter, you get back on track for the next quarter. Fail small, not big.” — Gretchen Rubin, Better Than Before_
