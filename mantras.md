@@ -1,11 +1,12 @@
 ---
 description: What I keep telling myself
-modified: 2026-12-11
+modified: 2026-12-13
 ---
 
 * I might be wrong.
 * Do what you can’t.
 * No hurry. No pause.
+* Just shoot. Don’t aim.
 * Everything is my fault.
 * Be sincere, not serious.
 * Human being, not doing.
@@ -16,7 +17,7 @@ modified: 2026-12-11
 * I will never be perfect, but I can always be better.
 * Work hard in silence. Let your work make the noise.
 * Live simple, work hard, be honest, then you are free.
-* Work hard until you no longer have to introduce yourself.
+* I have no limits. I am capable of much more than I realize.
 * Remain as calm as the river’s surface, yet as strong as its current.
 * I am my unhappiest self in public, yet that’s where I seem the happiest.
 * I will not be another flower, picked for my beauty, and left to die. I will be wild, difficult to find, and impossible to forget.
