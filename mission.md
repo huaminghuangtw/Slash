@@ -1,6 +1,6 @@
 ---
 description: 我的人生使命
-modified: 2026-12-14
+modified: 2026-12-16
 ---
 
 > “Everything starts with vision. You have to see it before you can achieve it. You will never regret the time you spend to develop a very clear vision. When I say clear, I mean so clear that it plays in your mind like a movie.” — Arnold Schwarzenegger
@@ -15,7 +15,7 @@ _我期待有一天，人類可以更重視數位斷捨離，而不是任由科�
 
 _我期待有一天，人類可以成為手機的主人，而非僕人；讓手機服務人類，而不是人類服務手機。_
 
-_我期待有一天，人類可以用更健康的手機使用習慣，守護身為人最重要的兩個資產：時間和注意力。_
+_我期待有一天，人類可以用更健康的手機使用習慣，守護身為人最重要的兩個資源：時間和注意力。_
 
 # 百年希望工程：幫助臺灣的學生運動員有更好的教育和體育環境
 
