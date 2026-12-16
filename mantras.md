@@ -1,6 +1,6 @@
 ---
 description: What I keep telling myself
-modified: 2026-12-13
+modified: 2026-12-16
 ---
 
 * I might be wrong.
@@ -11,6 +11,8 @@ modified: 2026-12-13
 * Be sincere, not serious.
 * Human being, not doing.
 * When in doubt, zoom out.
+* Shut up, Suit up, Show up.
+* Relax. Take a deep breath.
 * Eat food. Not too much. Mostly plants.
 * Take a simple idea, and take it seriously.
 * I am him inside and out, always here and now.
