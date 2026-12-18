@@ -1,6 +1,6 @@
 ---
 description: 關於我
-modified: 2026-12-17
+modified: 2026-12-18
 ---
 
  👋 嗨，我是樺明，歡迎來到我的個人博物館、數位花園暨第二大腦！
@@ -27,6 +27,7 @@ modified: 2026-12-17
 * [睡覺](https://huam.ing/20260106) 是我每天最重要的任務
 * 興趣是發呆、[呼吸](https://youtu.be/DbDoBzGY3vo)、觀察人類 [^14]
 * 喜歡透過 [寫作](https://huam.ing/writing) 來探索內心感受
+* 對花時間打造系統這件事很執著
 * 很怕自己 [帶著未開發的潛能死去](https://sive.rs/htl23) [^15] [^16]
 * 花很多時間冥想、[散步](https://huam.ing/walking)、冷熱交替
 * 每日手機螢幕時間不會超過 1 小時
@@ -42,9 +43,9 @@ modified: 2026-12-17
 * 思考慢，但 [長遠](https://huam.ing/mission)，只想玩有複利效果的 [無限遊戲](https://huam.ing/finite-and-infinite-games) [^19]
 * 對於 [健康](https://huam.ing/lifelog)、[卓越](https://huam.ing/dear-today-me)、[真理](https://huam.ing/beliefs) 的追尋，有著無可救藥的熱情
 * 理工直男，曾受過 [機械工程](https://pme.site.nthu.edu.tw/) 和 [計算力學](https://www.tum.de/en/studies/degree-programs/detail/computational-mechanics-master-of-science-msc) 的填鴨式教育 [^20]
-* 我 [不看新聞](https://huam.ing/20260731)，也 [不滑社群媒體](https://huam.ing/quit-social-media)，因為內心的平靜很重要 [^21]
+* 我 [不看新聞](https://huam.ing/20260731)，也 [不滑社群媒體](https://huam.ing/quit-social-media)，因為 [內心的平靜](https://huam.ing/peace-from-mind) 很重要 [^21]
 * 討厭各種形式的資源浪費，老是想找到 [剛剛好](../Blog/posts/20251114.md) 的甜蜜點
-* 喜歡研究生產力 [^22] 和 [自動化](https://shortcutomation.com)，因為時間非常非常珍貴
+* 喜歡研究生產力 [^22] 和 [自動化](https://shortcutomation.com)，因為 [時間非常非常珍貴](https://huam.ing/time-is-the-most-valuable-asset)
 * 希望 [墓誌銘](https://huam.ing/20260828) 上寫著：黃樺明，到最後一刻，[姿勢依舊向前](https://youtu.be/RRHqKIzMml8?t=26)
 * 喜歡 [耐力運動](https://www.strava.com/athletes/huaminghuang)，尤其是騎公路車和 [跑步](https://huam.ing/20261021)，長大想玩 [鐵人三項](https://www.ironman.com/races/im-world-championship-kona)
 * 看起來像體育班的非科班普通生，小時候的夢想是當職業運動員 [^23]
@@ -58,7 +59,7 @@ modified: 2026-12-17
 
 	<div data-quarter-clock></div>
 
-* 12:34 是我最喜歡的時間。12:34 前，我都在努力償還早上睜開眼就欠下的一屁股債：[深度工作](https://huam.ing/deep-work-machine)、[運動流汗](https://huam.ing/20260618)、[冰澡](https://huam.ing/20260109)；他們無法用錢解決，只能靠 [勞動](https://huam.ing/2026-10-30) ！「_如何在 12:34 前贏得對自己的尊敬？_」是我每天起床時都會捫心自問的問題。
+* 12:34 是我最喜歡的時間。12:34 前，我都在努力償還早上睜開眼就欠下的一屁股債：[深度工作](https://huam.ing/deep-work-machine)、[運動流汗](https://huam.ing/20260618)、[冰澡](https://huam.ing/20260109)；他們無法用錢解決，只能靠 [勞動](https://huam.ing/2026-10-30) ！「_如何在 12:34 前贏得對自己的尊敬？_」是我每天起床前會捫心自問的問題。
 * [這](https://nav.al)[五](https://sive.rs)[位](https://sahilbloom.com)[學](https://tim.blog)[長](https://aliabdaal.com) 改變了我的人生，沒有他們，我到現在還是一塊不知何去何從的浮木。他們讓我決定要透過文字的力量影響更多生命，就像他們對我的影響一樣 🙇🏽
 * 深深著迷 [網頁開發設計](https://huam.ing/colophon)、[科學化訓練](https://www.strava.com/athletes/huaminghuang)、[整理學習筆記](https://huam.ing/notes) 和 [用手機寫程式](https://github.com/huaminghuangtw) [^26]。雖然沒有到廢寢忘食的程度 [^27]，但如果沒有在做這些事，就是在準備做這些事的路上。[^28]
 
@@ -81,7 +82,7 @@ modified: 2026-12-17
 * 當個瀟灑的人 [^34]
 * 當個無用之人 [^35]
 * [在睡夢中死去](https://huam.ing/20260617)
-* [沒有任何後悔](https://huam.ing/20251031)
+* [沒有任何後悔](https://huam.ing/20251031) [^36]
 * 永保赤子之心
 
 # 其他頁面
@@ -107,14 +108,14 @@ modified: 2026-12-17
 [Let’s talk!](https://huam.ing/contact) ✌🏼
 
 [^1]: 指無趣的飲食習慣和生活作息 😝
-[^2]: 所以被完美主義困擾很多年，有時會想太多、鑽牛角尖，還在拿捏平衡點！
+[^2]: 所以被完美主義困擾很多年，有時會想太多、鑽牛角尖，還在拿捏平衡點。
 [^3]: _「我有一些夥伴並不那麼強，但我仍然希望他們和我在一起。所以我必須比其他人更強，否則我會失去他們。」— 魯夫《海賊王》_
 [^4]: [強者要為弱者而活。](https://youtu.be/PmTFBJLZD58?t=3m41s)
 [^5]: _「我們最深的恐懼，並非自己不夠好，而是超乎想像的能力。真正讓我們害怕的，不是黑暗，而是自身綻放的光芒。畏縮的態度並不能改變世界，隱藏內在的潛能並不會讓他人更有安全感。我們都注定要像孩子一樣閃耀 — 這道光，不只存在於少數人，而是存在於每一個人。當我們允許自己發光時，無形中也給予旁人同樣的許可，邀請他們一起這麼做。當我們從恐懼中解放自己，我們的存在自然也會激勵、啟發、感動身邊的人。」— 電影《[卡特教頭](https://www.imdb.com/title/tt0393162/)》_
 [^6]: _[“I don’t want to rule or conquer anyone. I should like to help everyone - if possible - Jew, Gentile - black man - white. We all want to help one another. Human beings are like that. We want to live by each other’s happiness - not by each other’s misery.” — Charlie Chaplin](https://youtu.be/J7GY1Xg6X20)_
 [^7]: _[「長大後，你可以不懂快樂，但不能不懂寂寞。」— 張西](https://www.youtube.com/shorts/3Qr9tlj_G-w)_
 [^8]: I’m not anti-social. I’m just pro-solitude.
-[^9]: 想過一個乾淨的減法人生 😌
+[^9]: 想過一個乾淨、專注、All-in 的減法人生 😌
 [^10]: 小熊維尼最喜歡的時間是「現在」、最喜歡的日子是「今天」、最喜歡的地方是「這裡」；而我最喜歡的字，是「Enoughness」。
 [^11]: _“I think it is possible for ordinary people to choose to be extraordinary.” — Elon Musk_
 [^12]: 為什麼？(1) 省力 (2) 份量控制
@@ -122,7 +123,7 @@ modified: 2026-12-17
 [^14]: 最喜歡去公園的斜坡大草坪，躺在瑜伽墊上做這些事 ☺️
 [^15]: 在人生最後一刻無撼地說出：此生足矣 😮‍💨
 [^16]: _“Your goal in life is to be able to say on the day before you die that you have fully become yourself.” — Kevin Kelly_
-[^17]: 或者說：不把外在評價、表面功夫太當一回事，單純用愛發電、為愛而生的人事物 😍
+[^17]: 或者說：不把外在評價、表面功夫太當一回事，單純為愛而生、用愛發電／灌溉的人事物 😍
 [^18]: 只是為了讓眼前的食物更好吃 😁
 [^19]: [死了以後要做什麼？](https://androidsky.netlify.app/lib.tngs.tn.edu.tw_2000/android/new/new-13.html)
 [^20]: 仍在從填鴨式教育的荼毒中恢復……盡量讓自己每天都進頭腦健身房做思想舉重 🏋️‍♂️，努力擺脫過去僵化的思考習慣。
@@ -141,3 +142,4 @@ modified: 2026-12-17
 [^33]: aka 通透
 [^34]: _[「不管在什麼地方，一個真正瀟灑的男人，總會因爲翩翩的行為舉止，還有自在合度的風格，讓人先注意到他的存在，然後才因爲好奇，進一步了解他的專業，最後才是他的頭銜。通常在酒會的紅地毯上，能夠讓男人和女人都感到興趣，雖然穿著正式的服裝，手上握著香檳酒杯，卻像在自己家裡穿著睡袍、拿著一杯熱巧克力同樣舒適，這種令人想要接近的男人，就是一個生命有著豐富層次的瀟灑男人。」— 褚士瑩《給自己 10 樣人生禮物》](https://www.books.com.tw/products/0010896448)_
 [^35]: _[“Art is useless by definition. If it was useful, it would be a tool.” — Derek Sivers](https://sive.rs/useless)_
+[^36]: 怎麼弄？對自己做出的每一個決定負起責任。
