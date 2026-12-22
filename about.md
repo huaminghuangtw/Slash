@@ -1,6 +1,6 @@
 ---
 description: 關於我
-modified: 2026-12-21
+modified: 2026-12-22
 ---
 
  👋 嗨，我是樺明，歡迎來到我的個人博物館、數位花園暨第二大腦！
@@ -103,6 +103,11 @@ modified: 2026-12-21
 * 我在信什麼 [`/beliefs`](https://huam.ing/beliefs) [`/values`](https://huam.ing/values) [`/mission`](https://huam.ing/mission)
 * 我在避什麼 [`/dont`](https://huam.ing/dont)
 * 我在念什麼 [`/mantras`](https://huam.ing/uses)
+
+# 讓我清醒地活下去的燃料
+
+* [`/quotes`](https://huam.ing/quotes)
+* [`/highlights`](https://huam.ing/highlights)
 
 # 🤝
 
