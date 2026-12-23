@@ -1,6 +1,6 @@
 ---
 description: Things I use daily
-modified: 2026-12-10
+modified: 2026-12-23
 ---
 
 # Personal Productivity System
@@ -60,6 +60,7 @@ modified: 2026-12-10
 * [Uni-ball One F](https://www.mpuni.co.jp/products/ballpoint_pens/gel/uniball_one/one_f.html)
 * [Tombow MONO graph fine](https://www.tombow.com/en/products/monograph-fine)
 * [Uni KURU TOGA](https://kurutoga.com)
+* [《讀曆書店》手撕日曆](https://www.newsvegshop.com/products)
 
 # Sport Gears
 
