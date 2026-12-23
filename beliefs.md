@@ -1,6 +1,6 @@
 ---
 description: 我信奉的核心原則
-modified: 2026-12-21
+modified: 2026-12-23
 ---
 
 * 咖哩飯不能拌。
@@ -56,7 +56,7 @@ modified: 2026-12-21
 * 人生中最珍貴的東西都是免費的；或者說：是無價的、是不能外包的、是再多錢也買不到的。[^49] [^50]
 * 多數努力，其實是在窮忙。一味埋頭苦幹，有時只是逃避思考如何簡化、讓事情更簡單。用手思考、頭手要並用。[^51]
 * [成功是一種感覺。它是不能衡量的，也不能戴在手上，更不能掛在牆上。成功，不是他人的尊敬，也不是社會的讚美。成功，是只有自己一個人的時候，打從心底為自己的努力感到驕傲。](https://www.goodreads.com/quotes/927691-what-is-success-to-laugh-often-and-much-to-win)
-* 人生本來就毫無意義，所有東西生不帶來，死不帶去，大家都是來旅行的；唯一能短暫擁有的，只有當下的體驗。所以，在有限的生命裡，無限地探索、搜集回憶，才是這輩子最重要的事。[^52]
+* 人生本來就毫無意義 [^52]，所有東西生不帶來，死不帶去，大家都是來旅行的；唯一能短暫擁有的，只有當下的體驗。所以，在有限的生命裡，無限地探索、搜集回憶，才是這輩子最重要的事。[^53]
 
 [^1]: _“There are also many situations in which it makes tactical sense to defer, delay, delegate, or procrastinate on any given task, and go work on something else instead in the meantime; not everything is equally important, and also a given task may in fact become much easier (and be completed in a much better way) if one waits for one’s own skills to get stronger, or for other events to happen that reduce the importance or need for the task in the first place.” — Terence Tao_
 [^2]: _“Patience is also a form of action.” — Auguste Rodin_
@@ -109,4 +109,5 @@ modified: 2026-12-21
 [^49]: _[“A fit body, a calm mind, a house full of love. These things cannot be bought—they must be earned.” — Naval Ravikant](https://twitter.com/naval/status/966512979066765313)_
 [^50]: _“As you take your eyes off the false prize, you put them on the real prizes: friends, family, sharing, caring, learning, meeting challenges, intimacy, rest, and being present, connected, and respected. In other words, those best things in life that are free. Like all things natural, building this wealth takes time, attention, patience, and reciprocity.” — Vicki Robin, [Your Money or Your Life](https://www.goodreads.com/work/quotes/1509321)_
 [^51]: _“I think most people are working too hard. I think most people are just basically spinning wheels. The older you get, the better you get at just declining work that you know is useless. I have this theory that 99% of work that you do is useless. You still have to do it because it’s iterating your way to the 1% that is useful. But, in an ideal world, if you are omniscient, you would just cut to the 1%.” — Naval Ravikant_
-[^52]: _“The business of life is the acquisition of memories. In the end that’s all there is.” — Bill Perkins, [Die with Zero](https://www.goodreads.com/work/quotes/71291883)_
+[^52]: _[“There is no meaning in life. Life is just life. It has no inherit meaning at all. You just project it with whatever meaning that suits you. But the most important thing is **remembering to remove whatever meaning is holding you back**. Because they say humans are 75% of water, but I think humans are also 99% unused potential. And most of us, the thing holding you back from where you are to where you want to be is always in your head. And it’s usually because you put ‘meaning’ on something that isn’t there. So **if you learn that life has no meaning, you will do whatever you want.**” — Derek Sivers](https://youtu.be/6aTaoGWjMvI?t=17m59)_
+[^53]: _“The business of life is the acquisition of memories. In the end that’s all there is.” — Bill Perkins, [Die with Zero](https://www.goodreads.com/work/quotes/71291883)_
