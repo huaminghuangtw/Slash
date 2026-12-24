@@ -1,6 +1,6 @@
 ---
 description: 關於我
-modified: 2026-12-22
+modified: 2026-12-24
 ---
 
  👋 嗨，我是樺明，歡迎來到我的個人博物館、數位花園暨第二大腦！
@@ -17,6 +17,7 @@ modified: 2026-12-22
 * 超級厭惡噪音
 * 無法一心二用
 * 金針菇愛好者
+* 心靈環保小尖兵
 * 偶像是 [小熊維尼](https://huam.ing/20260102) [^12]
 * 拒絕平庸的平凡人 [^13]
 * 喜歡用 [攪拌匙](https://www.google.com/search?q=攪拌匙&udm=2) 吃飯 [^14]
@@ -134,7 +135,7 @@ modified: 2026-12-22
 [^17]: 最喜歡去公園的斜坡大草坪，躺在瑜伽墊上做這些事 ☺️
 [^18]: 在人生最後一刻無撼地說出：此生足矣 😮‍💨
 [^19]: _“Your goal in life is to be able to say on the day before you die that you have fully become yourself.” — Kevin Kelly_
-[^20]: 或者說：不把外在評價、表面功夫太當一回事，單純為愛而生、用愛發電／灌溉的人事物 😍
+[^20]: 或者說：不把外在評價、表面功夫太當一回事，充滿古早味，單純為愛而生、用愛發電／灌溉的人事物 😍
 [^21]: 只是為了讓眼前的食物更好吃 😁
 [^22]: [死了以後要做什麼？](https://androidsky.netlify.app/lib.tngs.tn.edu.tw_2000/android/new/new-13.html)
 [^23]: 仍在從填鴨式教育的荼毒中恢復……盡量讓自己每天都進頭腦健身房做思想舉重 🏋️‍♂️，努力擺脫過去僵化的思考習慣。
