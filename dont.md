@@ -1,11 +1,11 @@
 ---
 description: 我提醒自己不要做的事
-modified: 2026-12-22
+modified: 2026-12-24
 ---
 
 > “All I want to know is where I’m going to die, so I’ll never go there.” — Charlie Munger
 
-下面是我還在練習的拒做清單（Anti-To-Do List）：
+🙅‍♂️ 下面是我還在練習的拒做清單（Anti-To-Do List）：
 
 - [ ] 不要急 [^1] [^2] [^3] [^4]
 - [ ] 不要停 [^5] [^6] [^7]
