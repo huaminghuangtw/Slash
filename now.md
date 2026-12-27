@@ -1,9 +1,9 @@
 ---
 description: What I’m doing now
 modified: 2026-12-21
-location: 🇹🇼 Chiayi County, Taiwan
-latitude: 23.4594
-longitude: 120.3322
+location: 🇹🇼 Kaohsiung City, Taiwan
+latitude: 22.6163
+longitude: 120.3133
 timeZone: Asia/Taipei
 ---
 
