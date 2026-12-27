@@ -1,6 +1,6 @@
 ---
 description: 關於我
-modified: 2026-12-24
+modified: 2026-12-27
 ---
 
  👋 嗨，我是樺明，歡迎來到我的個人博物館、數位花園暨第二大腦！
@@ -126,7 +126,7 @@ modified: 2026-12-24
 [^8]: _[「長大後，你可以不懂快樂，但不能不懂寂寞。」— 張西](https://www.youtube.com/shorts/3Qr9tlj_G-w)_
 [^9]: I’m not anti-social. I’m just pro-solitude.
 [^10]: 想過一個乾淨、專注、All-in 的減法人生 😌
-[^11]: 練習端盤子、謙卑、服務客人，以及 [超乎常理的款待](https://www.books.com.tw/products/0010960270)
+[^11]: 練習端盤子、謙卑、服務客人，還有 [超乎常理的款待](https://www.books.com.tw/products/0010960270)。
 [^12]: 小熊維尼最喜歡的時間是「現在」、最喜歡的日子是「今天」、最喜歡的地方是「這裡」；而我最喜歡的字，是「Enoughness」。
 [^13]: _“I think it is possible for ordinary people to choose to be extraordinary.” — Elon Musk_
 [^14]: 為什麼？(1) 省力 (2) 份量控制
