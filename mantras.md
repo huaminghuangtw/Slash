@@ -1,8 +1,9 @@
 ---
 description: What I keep telling myself
-modified: 2026-12-26
+modified: 2026-12-28
 ---
 
+* Less is more.
 * I might be wrong.
 * Do what you can’t.
 * No hurry. No pause.
