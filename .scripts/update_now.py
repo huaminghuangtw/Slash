@@ -52,7 +52,8 @@ def flag(iso2: str) -> str:
     return "".join(chr(0x1F1E6 + ord(letter) - ord("A")) for letter in iso2.upper())
 
 
-def journal_location() -> tuple[str, date] | None:
+def journal_location() -> tuple[list[str], date] | None:
+    """Newest journal `location:`, as segments; empty values are skipped."""
     day = date.today()
     for _ in range(LOOKBACK_DAYS):
         path = JOURNAL / f"{day:%Y}" / f"{day:%m-%B}" / f"{day:%Y_%m_%d}.md"
@@ -60,7 +61,13 @@ def journal_location() -> tuple[str, date] | None:
             block = FRONTMATTER.match(path.read_text(encoding="utf-8"))
             line = LOCATION_LINE.search(block.group(1)) if block else None
             if line:
-                return line.group(1).strip("\"'"), day
+                segments = [
+                    part.strip()
+                    for part in line.group(1).strip("\"'").split(",")
+                    if part.strip()
+                ]
+                if segments:
+                    return segments, day
         day -= timedelta(days=1)
     return None
 
@@ -160,8 +167,7 @@ def main() -> int:
         )
         return 0
 
-    raw, day = found
-    segments = [part.strip() for part in raw.split(",") if part.strip()]
+    segments, day = found
     label = ", ".join(segments[-2:])
 
     lines, rest, before = read_now()
