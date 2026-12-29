@@ -1,9 +1,11 @@
 ---
 description: What I keep telling myself
-modified: 2026-12-28
+modified: 2026-12-29
 ---
 
+* Die empty.
 * Less is more.
+* Beat yesterday.
 * I might be wrong.
 * Do what you can’t.
 * No hurry. No pause.
