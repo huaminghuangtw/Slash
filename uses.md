@@ -1,6 +1,6 @@
 ---
 description: Things I use daily
-modified: 2026-12-24
+modified: 2027-01-02
 ---
 
 # Personal Productivity System
@@ -52,7 +52,7 @@ modified: 2026-12-24
 * [Stillcolor](https://github.com/aiaf/Stillcolor) [^2]
 * [Bluesnooze](https://github.com/odlp/bluesnooze) [^3]
 * [noTunes](https://github.com/tombonez/noTunes) [^4]
-
+- [Fliqlo](https://fliqlo.com) [^6]
 # Stationary
 
 * [Uni-ball One F](https://www.mpuni.co.jp/products/ballpoint_pens/gel/uniball_one/one_f.html)
@@ -101,3 +101,4 @@ modified: 2026-12-24
 [^3]: Disable bluetooth (BLE) when the lid is closed
 [^4]: Prevent iTunes or Apple Music from launching when bluetooth headphones reconnect
 [^5]: I use it for workouts, setting timers for naps, setting alarms for wakeup, and tracking my sleep/HRV/walking steps, etc.
+[^6]: A flip clock screensaver
